@@ -1,65 +1,47 @@
-# 👋 Hi, I'm Redouane Maamri  
+# Hi, I'm Redouane Maamri 👋
 
-> *"Transforming ideas into scalable digital solutions — through code, design, and automation."*
+**Final-year engineering student in Data & AI at EMSI Casablanca.** I build data pipelines and AI assistants that run locally, and I measure whether they actually work.
 
-🎓 Fourth-year Computer Science & Networks Engineering student at **EMSI**  
-💼 Aspiring **DevOps Engineer** & skilled **Web Developer** with a strong foundation in backend & frontend frameworks  
-🧠 Passionate about building impactful, real-world applications with a focus on **clean code**, **efficiency**, and **user experience**
+🎯 **Looking for a 4–6 month PFE internship (end-of-studies) in Data Engineering or AI, starting February 2027.**
 
----
-
-## 🧰 Tech Stack
-
-### 💻 Languages & Frameworks
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white" />
-  <img src="https://img.shields.io/badge/Symfony-000000?style=flat&logo=symfony&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat&logo=microsoft-sql-server&logoColor=white" />
-</p>
-
-### 🛠️ Tools & Platforms
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white" />
-</p>
+📬 maamriredouane9@gmail.com · [LinkedIn](https://www.linkedin.com/in/redouane-maamri-487895292/) · Instagram: [@__redouane1__](https://www.instagram.com/__redouane1__/) (educational Data & AI content)
 
 ---
 
-## 📂 Featured Projects
+## ⭐ Featured projects
 
-- 🎬 **Movie Ticket Reservation System** — Full-stack app (Django + React)
-- 📚 **Library Management Platform** — Laravel + MySQL admin dashboard
-- 🌐 **EMSI Website Clone** — Static UI website (HTML + Tailwind CSS)
-- ✅ **Smart To-Do List** — Filtering, storage, and task tracking system
-- 🗂️ **Developer Portfolio** — Fully responsive site (React + Tailwind CSS)
-- 📝 **Post Management App** — Symfony-based CRUD app with role-based access
+### [DocuMind AI](https://github.com/Redouane-Maamri/Application-de-recherche-documentaire): a local document assistant that checks its own answers
+Ask questions about your PDFs and get answers with the exact file and page. Runs 100% locally (Ollama), and no document ever leaves the machine.
+- **Verified answers:** every sentence is checked against the passage it cites (semantic similarity, plus every number and date must appear in the source)
+- **Measured on 30 reference questions:** 92–96% correct answers, 0% false refusals, 100% correct "not in the documents" on out-of-scope questions, citation accuracy 16% → 64–76%
+- Prompt-injection filter (4/4 hidden instructions resisted), document-type classifier, audit log
+- `Python` `Ollama` `qwen2.5` `ChromaDB` `Streamlit` `scikit-learn` `Docker` `GitHub Actions CI` `pytest`, built as a 2-person team
+
+### [Multi-Agent Learning Assistant](https://github.com/Redouane-Maamri/multi-agent-communication-assistant-main)
+RAG assistant where four specialised agents (retrieval, explanation, summary, validation) work together on course documents, with local LLMs.
+`Python` `RAG` `local LLMs` `vector embeddings`
+
+### [News Data Pipeline](https://github.com/Redouane-Maamri/Pipeline-de-donn-es-scraping-ETL-avec-PostgreSQL-et-visualisation-via-Metabase): scraping → ETL → dashboards
+Daily Airflow pipeline that scrapes Moroccan news, cleans it through a **Medallion architecture (Bronze / Silver / Gold)**, loads it into PostgreSQL and serves dashboards in Metabase.
+`Airflow` `BeautifulSoup` `Pandas` `PostgreSQL` `Metabase` `Docker Compose`
+
+### [EnergyPulse](https://github.com/Redouane-Maamri/EnergyPulse): energy consumption anomaly detection
+PySpark pipeline on the London Smart Meter dataset, with one Isolation Forest model per household and an interactive Streamlit dashboard.
+`PySpark` `scikit-learn` `Isolation Forest` `Streamlit` `Plotly`
+
+### [RetailIQ AI](https://github.com/Redouane-Maamri/RetailIQ-AI): retail analytics platform
+Upload a sales dataset; it is validated, cleaned and loaded into PostgreSQL, then explored in an interactive dashboard (KPIs, products, customers, geography).
+`Python` `Pandas` `PostgreSQL` `SQLAlchemy` `Streamlit` `Plotly`
 
 ---
 
-## 🌱 Currently Exploring
+## 🧰 Tech stack
 
-- 🔧 **Docker**, **CI/CD pipelines**, and **AWS Cloud services**
-- 🔍 Improving code quality with **Clean Architecture & Testing**
-- 🌐 Building real freelance-ready tools & SaaS-style projects
-- 💬 Sharpening **communication & English fluency** for global work
+**Data engineering:** Python · SQL · Pandas · PySpark · Airflow · PostgreSQL · ETL / Medallion architecture
+**AI / ML:** scikit-learn · RAG · LangChain · OpenAI API · Ollama (local LLMs) · ChromaDB · embeddings
+**Visualisation:** Streamlit · Plotly · Power BI · Metabase
+**Engineering:** Docker · Git / GitHub · GitHub Actions CI · pytest · Linux
 
----
+## 🎥 Beyond code
 
-## 🤝 Let’s Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/redouane-maamri-487895292/)  
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:maamriredouane9@gmail.com)  
-[🌐 Visit my portfolio](https://portfolioredouane.vercel.app)
-
----
-
-### 💡 Favorite Quote  
-> *"Success is the result of preparation, hard work, and learning from failure."* — Colin Powell
+I create educational Data & AI content on Instagram and mentor students on their projects. Explaining technical work simply is part of how I learn.
